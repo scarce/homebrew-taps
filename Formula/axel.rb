@@ -2,18 +2,18 @@
 class Axel < Formula
   desc "Agent orchestration, designed for Rex"
   homepage "https://axel.md"
-  version "0.3.197"
+  version "0.3.198"
   license "Apache-2.0"
 
   depends_on :macos
 
   on_arm do
-    url "https://github.com/lgalabru/axel/releases/download/v0.3.197/axel-0.3.197-aarch64-apple-darwin.tar.gz"
-    sha256 "b630346b2cc2123fbc4f67c3d9725d51711fa3d387549660c90b920da430290b"
+    url "https://github.com/lgalabru/axel/releases/download/v0.3.198/axel-0.3.198-aarch64-apple-darwin.tar.gz"
+    sha256 "57ada652ac22e5da52b21dfbf3869f5448703702e49f211f1541889fe26c8be0"
   end
   on_intel do
-    url "https://github.com/lgalabru/axel/releases/download/v0.3.197/axel-0.3.197-x86_64-apple-darwin.tar.gz"
-    sha256 "54d9479a3b717ec5ef93990731b2bfbc865a948312f54e54f0bc47c38c99b3a1"
+    url "https://github.com/lgalabru/axel/releases/download/v0.3.198/axel-0.3.198-x86_64-apple-darwin.tar.gz"
+    sha256 "fd728438aa93a245a8678821abcb0cf4858111ab5b3e0fcfc436260d57e7712e"
   end
 
   def install
